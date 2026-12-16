@@ -30,7 +30,9 @@ Contributed to product ideation, solution design and user interface development,
 ### [Honeypot Detection](https://github.com/javirmmn/malackathon-2026)
 `Cybersecurity` `Artificial Intelligence` `Network Analysis`
 
-Collaborative cybersecurity project developed during Malackathon 2026, focused on distinguishing legitimate network services from traditional and AI-generated honeypots.
+**First place — NICS Lab Challenge, III Malackathon 2026.**
+
+Team project developing an evidence-based network service classifier to distinguish legitimate services, traditional honeypots and generative AI honeypots. The automated classifier matched the team's manual classification for all 26 services in the challenge environment.
 
 ### SOFIA
 `Artificial Intelligence` `Personal Intelligence` `macOS`
@@ -69,6 +71,8 @@ Personal intelligence application designed to learn from users, centralise their
 ---
 
 ## Media & Recognition
+
+- **First place — NICS Lab Challenge, III Malackathon 2026** — [Team project and results](https://github.com/javirmmn/malackathon-2026)
 
 - **Diario SUR** — [AI-powered lip-reading technology developed by University of Málaga students](https://www.diariosur.es/cronicauma/estudiantes-uma-crean-herramienta-ia-capaz-leer-20261021214136-nt.html)
 - **Antena 3 Noticias** — [Conecta2 media coverage](https://www.instagram.com/reel/DgIW-JaD0NA/)
