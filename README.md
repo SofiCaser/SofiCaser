@@ -5,7 +5,9 @@
 
 University of Málaga · Expected graduation 2028
 
-I'm interested in the intersection of cybersecurity and artificial intelligence, with a particular focus on secure software development, intelligent systems and technology that solves real-world problems.
+My focus is application security, secure software engineering and AI security. My academic and personal projects explore authentication, automated security testing, network service analysis and policy-controlled AI systems.
+
+**Seeking an international cybersecurity internship for Summer 2027.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sofía-casermeiro-9350bb378/)
 
@@ -16,16 +18,9 @@ I'm interested in the intersection of cybersecurity and artificial intelligence,
 ### [UniCoin](https://github.com/SofiCaser/UNICOIN)
 `Application Security` `Secure Software Engineering`
 
-Secure software development project focused on authentication, session management, security testing and secure design patterns.
+Academic team project focused on secure software engineering. My contributions include credential management, session handling and security-driven testing. The portfolio fork includes automated unit tests and Bandit static analysis through GitHub Actions.
 
-### [Conecta2](projects/conecta2/README.md)
-`Artificial Intelligence` `Accessibility` `Product Development`
-
-AI-powered lip-reading solution designed to help people with speech difficulties communicate.
-
-Contributed to product ideation, solution design and user interface development, translating technical capabilities into an accessibility-focused user experience.
-
-**Featured in Diario SUR and Antena 3 Noticias.**
+[![Security checks](https://github.com/SofiCaser/UNICOIN/actions/workflows/security.yml/badge.svg)](https://github.com/SofiCaser/UNICOIN/actions/workflows/security.yml)
 
 ### [Honeypot Detection](https://github.com/javirmmn/malackathon-2026)
 `Cybersecurity` `Artificial Intelligence` `Network Analysis`
@@ -42,6 +37,15 @@ Personal intelligence application designed to learn from users, centralise their
 *Independent personal project — in active development.*
 
 Local-first macOS architecture, policy-controlled AI actions, deterministic planning and privacy-oriented integrations.
+
+### [Conecta2](projects/conecta2/README.md)
+`Artificial Intelligence` `Accessibility` `Product Development`
+
+AI-powered lip-reading solution designed to help people with speech difficulties communicate.
+
+Contributed to product ideation, solution design and user interface development, translating technical capabilities into an accessibility-focused user experience.
+
+**Featured in Diario SUR and Antena 3 Noticias.**
 
 ---
 
