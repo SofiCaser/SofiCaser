@@ -18,7 +18,7 @@ I'm interested in the intersection of cybersecurity and artificial intelligence,
 
 Secure software development project focused on authentication, session management, security testing and secure design patterns.
 
-### [Conecta2](https://github.com/yerayperalta/labios)
+### [Conecta2](projects/conecta2/README.md)
 `Artificial Intelligence` `Accessibility` `Product Development`
 
 AI-powered lip-reading solution designed to help people with speech difficulties communicate.
