@@ -1,30 +1,80 @@
-# Sofia Casermeiro
+
+# Hi, I'm Sofia Casermeiro.
 
 **Cybersecurity & Artificial Intelligence Student**
 
-Exploring the intersection of cybersecurity, artificial intelligence and secure software engineering. Interested in building intelligent, reliable and secure technology that addresses real-world challenges.
+University of Málaga · Expected graduation 2028
 
-### Areas of interest
+I'm interested in the intersection of cybersecurity and artificial intelligence, with a particular focus on secure software development, intelligent systems and technology that solves real-world problems.
 
-- Application Security & Secure Software Development
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sofía-casermeiro-9350bb378/)
+
+---
+
+## Selected Projects
+
+### [UniCoin](https://github.com/SofiCaser/UNICOIN)
+`Application Security` `Secure Software Engineering`
+
+Secure software development project focused on authentication, session management, security testing and secure design patterns.
+
+### [Conecta2](https://github.com/yerayperalta/labios)
+`Artificial Intelligence` `Accessibility` `Product Development`
+
+AI-powered lip-reading solution designed to help people with speech difficulties communicate.
+
+Contributed to product ideation, solution design and user interface development, translating technical capabilities into an accessibility-focused user experience.
+
+**Featured in Diario SUR and Antena 3 Noticias.**
+
+### [Honeypot Detection](https://github.com/javirmmn/malackathon-2026)
+`Cybersecurity` `Artificial Intelligence` `Network Analysis`
+
+Collaborative cybersecurity project developed during Malackathon 2026, focused on distinguishing legitimate network services from traditional and AI-generated honeypots.
+
+### SOFIA
+`Artificial Intelligence` `Personal Intelligence` `macOS`
+
+Personal intelligence application designed to learn from users, centralise their digital lives and intelligently organise tasks and commitments.
+
+*Currently in development.*
+
+---
+
+## Technical Skills
+
+**Programming**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+
+**Tools & Technologies**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nmap](https://img.shields.io/badge/Nmap-315F9E?style=flat-square)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+
+**Areas of Interest**
+
+- Application Security
+- Secure Software Engineering
 - Artificial Intelligence & Machine Learning
-- Computer Vision
 - Network Security
 - AI for Accessibility
 
-### Selected Projects
+---
 
-| Project | Description |
-| :--- | :--- |
-| [UniCoin](https://github.com/SofiCaser/UNICOIN) | Secure software engineering, authentication, cryptography and security testing. |
-| Conecta2 | Collaborative AI-powered lip-reading project focused on accessibility, featured in newspaper and television coverage. |
-| Honeypot Detection | Cybersecurity hackathon project focused on distinguishing legitimate network services from traditional and AI-generated honeypots. |
-| SOFIA | Personal intelligence system for macOS. Currently in development. |
+## Media & Recognition
 
-### Beyond the Code
+- **Diario SUR** — [AI-powered lip-reading technology developed by University of Málaga students](https://www.diariosur.es/cronicauma/estudiantes-uma-crean-herramienta-ia-capaz-leer-20261021214136-nt.html)
+- **Antena 3 Noticias** — [Conecta2 media coverage](https://www.instagram.com/reel/DgIW-JaD0NA/)
 
-I enjoy tackling technical challenges through collaborative projects, hackathons and experimentation, particularly where artificial intelligence and cybersecurity intersect.
+---
 
-### Currently
+## Currently
 
-Seeking international internship opportunities for Summer 2027 in cybersecurity, artificial intelligence and application security.
+Open to international internship opportunities for Summer 2027 in cybersecurity, artificial intelligence and secure software engineering.
