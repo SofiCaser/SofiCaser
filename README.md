@@ -34,12 +34,14 @@ Contributed to product ideation, solution design and user interface development,
 
 Team project developing an evidence-based network service classifier to distinguish legitimate services, traditional honeypots and generative AI honeypots. The automated classifier matched the team's manual classification for all 26 services in the challenge environment.
 
-### SOFIA
+### [SOFIA](projects/sofia/README.md)
 `Artificial Intelligence` `Personal Intelligence` `macOS`
 
 Personal intelligence application designed to learn from users, centralise their digital lives and intelligently organise tasks and commitments.
 
-*Currently in development.*
+*Independent personal project — in active development.*
+
+Local-first macOS architecture, policy-controlled AI actions, deterministic planning and privacy-oriented integrations.
 
 ---
 
